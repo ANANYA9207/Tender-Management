@@ -53,6 +53,4 @@ The application follows a three-tier architecture:
 
 The main objective of the Tender Management System is to digitize the traditional tendering process, reduce manual work, maintain accurate records, and provide an efficient and transparent platform for managing tenders.
 
-## Author
 
-**Ananya U**
